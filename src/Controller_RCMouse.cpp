@@ -41,29 +41,25 @@ Controller_RCMouse::~Controller_RCMouse()
 
 void Controller_RCMouse::update()
 {
-    const unsigned int tolerance = 7;
     float x, y;
     Uint8 buttons;
     buttons = SDL_GetRelativeMouseState(&x, &y);
 
-    //X Axis
-    if (abs(x) > tolerance)
+    mouse_x += x;
+    mouse_y += y;
+
+    //X Axis - consume accumulated movement
+    if (mouse_x > 0.0f)
     {
-        if (x > 0)
-        {
-            left = false;
-            right = true;
-        }
-        else if (x < 0)
-        {
-            right = false;
-            left = true;
-        }
-        else
-        {
-            right = false;
-            left = false;
-        }
+        left = false;
+        right = true;
+        mouse_x -= 1.0f;
+    }
+    else if (mouse_x < 0.0f)
+    {
+        right = false;
+        left = true;
+        mouse_x += 1.0f;
     }
     else
     {
@@ -71,24 +67,18 @@ void Controller_RCMouse::update()
         left = false;
     }
 
-    //Y Axis
-    if (abs(y) > tolerance)
+    //Y Axis - consume accumulated movement
+    if (mouse_y > 0.0f)
     {
-        if (y > 0)
-        {
-            up = false;
-            down = true;
-        }
-        else if (y < 0)
-        {
-            down = false;
-            up = true;
-        }
-        else
-        {
-            down = false;
-            up = false;
-        }
+        up = false;
+        down = true;
+        mouse_y -= 1.0f;
+    }
+    else if (mouse_y < 0.0f)
+    {
+        down = false;
+        up = true;
+        mouse_y += 1.0f;
     }
     else
     {

@@ -49,6 +49,9 @@ private:
     bool right;
     bool up;
     bool down;
+
+    float mouse_x;
+    float mouse_y;
 };
 
 #endif
