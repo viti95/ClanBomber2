@@ -43,7 +43,7 @@ AC_CONFIG_FILES([
 	src/fonts/Makefile
 	src/maps/Makefile
 	src/menuentry/Makefile
-	src/menuentry/clanbomber.desktop
+	src/menuentry/io.github.viti95.ClanBomber2.desktop
 	src/pics/Makefile
 	src/wavs/Makefile
 	po/Makefile.in

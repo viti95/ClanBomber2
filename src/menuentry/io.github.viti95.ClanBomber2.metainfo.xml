@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.viti95.ClanBomber2</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-2.0-or-later</project_license>
+  <name>ClanBomber2</name>
+  <summary>Bomberman-like multiplayer game</summary>
+  <description>
+    <p>
+      ClanBomber2 is a free Bomberman-like multiplayer game. Players place
+      bombs to blow up their opponents and the maze around them while
+      collecting extras that give them an advantage.
+    </p>
+    <p>
+      Up to four players can play on one computer, with computer-controlled
+      opponents available as well. A built-in map editor lets you create your
+      own arenas.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.viti95.ClanBomber2.desktop</launchable>
+  <url type="homepage">https://github.com/viti95/ClanBomber2</url>
+  <url type="bugtracker">https://github.com/viti95/ClanBomber2/issues</url>
+  <provides>
+    <binary>clanbomber2</binary>
+  </provides>
+  <categories>
+    <category>Game</category>
+    <category>ActionGame</category>
+  </categories>
+  <content_rating type="oars-1.1"/>
+</component>
