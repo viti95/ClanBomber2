@@ -2,10 +2,7 @@
 Type=Application
 Version=1.0
 Name=ClanBomber
-#GenericName=
 Comment=Bomb your way through the maze
-#Icon=/path/to/icon.png
+Icon=io.github.viti95.ClanBomber2
 Exec=clanbomber2
-Categories=Game
-Categories=ActionGame
-#Categories=ArcadeGame
+Categories=Game;ActionGame;

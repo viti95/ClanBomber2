@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=@PACKAGE_NAME@
+Comment=Bomb your way through the maze
+Icon=io.github.viti95.ClanBomber2
+Exec=clanbomber2
+Categories=Game;ActionGame;
